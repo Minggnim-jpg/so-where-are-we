@@ -133,6 +133,32 @@ To continue in another conversation, the assistant must have access to the same 
 
 Relationship Compass runs inside an AI assistant that can read the skill and its reference files. Persistent profiles also require local file read/write capabilities.
 
+### Prerequisites
+
+- Node.js 22.20.0 or newer, with npm / npx. The commands below pin the tested CLI version, `skills@1.7.0`.
+- Git and network access to GitHub and npm.
+- An AI assistant that can read local skills. Saving profiles also requires file read/write permissions.
+
+### Command-line installation (project scope, targeting Codex)
+
+Open a terminal in the working directory where you intend to use Compass, then run:
+
+```bash
+npx --yes skills@1.7.0 add Minggnim-jpg/relationship-compass --agent codex --skill compass --yes
+```
+
+This installs into `.agents/skills/compass/` in the current directory, without a global installation flag. If that project already has a skill with the same name, compare the contents and preserve your configuration first. If you already use a skill manager, follow its distribution rules.
+
+Check whether the installer lists `compass`:
+
+```bash
+npx --yes skills@1.7.0 list --agent codex
+```
+
+A listing confirms installer recognition of the files, not model loading. Open the same working directory in your AI assistant and explicitly select `compass` using the host's skill-loading mechanism; implicit invocation is disabled for this skill. If it is not found, check the working directory and skill discovery paths. For other hosts, consult the [skills CLI documentation](https://github.com/vercel-labs/skills); they were not individually tested here.
+
+### Alternatively, ask your assistant to install it
+
 Give the following request to an assistant that supports local skills:
 
 ```text
@@ -145,10 +171,12 @@ do not overwrite existing configuration or personal data.
 
 You can also download the repository and place the complete skill files in your host's `compass` skill directory. Consult that host's documentation for the location and loading procedure. This repository contains skill instructions and reference material; it is not a standalone chat application.
 
+### First use
+
 Once `compass` is installed and loaded, start with a concrete question:
 
 ```text
-Use Relationship Compass to help me understand this interaction.
+Use compass (Relationship Compass) to help me understand this interaction.
 The background is… My goal is… Here is the conversation…
 ```
 
@@ -158,9 +186,12 @@ I want to say… Keep it natural, and don't make promises I can't keep.
 ```
 
 ```text
-Create a separate profile for A in the data directory I specify.
+Use compass to create a separate profile for A.
+Save it in compass-data/ in the current working directory and report the file location.
 Start by recording this background…
 ```
+
+After saving, you can inspect `index.json` and `people/` in that directory. Keep personal records out of public repositories. To review them in a later conversation, specify the same data directory and person.
 
 You do not need to fill out a complete profile before asking for advice. Start with the immediate issue and add context when it matters.
 
@@ -177,6 +208,10 @@ The analysis frameworks, communication references, and recordkeeping instruction
 - This project does not automatically monitor messaging apps or send messages on your behalf.
 
 ## What has been checked
+
+On 2026-09-29, a project-scoped installation was checked on macOS with Node.js 25.1.0 and `skills@1.7.0`: the CLI discovered and installed `compass` from the public repository; all 19 files matched the published version, local reference links resolved, and the installer listed the skill. CLI telemetry was disabled for the test.
+
+The current assistant then explicitly read the installed skill and performed analysis, saving, readback, and a follow-up update using fictional material, preserving the original record. Automatic discovery and loading in a separate fresh Codex session were not tested, nor were all other hosts. These checks are not a full cross-host compatibility test.
 
 A file workflow was exercised with three fictional people: creating profiles, saving entries, and reading them back. Updating B left A's and C's files unchanged. This checks that specific workflow, not every model, host, or long-term usage scenario.
 
