@@ -77,6 +77,8 @@ Any scores in the compass are heuristic estimates, not statements such as “The
 
 The reply should support the action. “I'll change” needs to be followed by real adjustments. “Let's meet again” needs arrangements both people want to follow through on.
 
+Drafted chat messages default to no more than 20 characters each, without punctuation, using spaces or separate lines for pauses. This format does not apply to analysis or records. Explicit user requests for tone and expression take precedence; necessary content can be split into messages.
+
 ## An example
 
 > This is a fictional illustration of the approach, not a recorded evaluation. Actual responses depend on the information you provide and the model you use.

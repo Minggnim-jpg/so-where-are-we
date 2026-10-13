@@ -1,5 +1,7 @@
 # 女性反感行为研究
 
+本文件为研究参考，部分概括和数字未逐项核实，不直接构成执行规则。具体建议以 SKILL.md 的事实、互惠、边界原则为准；聊天格式以 analysis-and-replies 为准，不按性别或单个信号推定动机。
+
 ## 研究来源
 
 - Collisson, B. et al. (2025). *The Ick: Disgust Sensitivity, Narcissism, and Perfectionism in Mate Choice Thresholds* (74男51女，24-72岁)
