@@ -1,2 +1,4 @@
+interface:
+  display_name: "所以我们是什么关系"
 policy:
   allow_implicit_invocation: false

@@ -1,4 +1,4 @@
-# 🧭 Relationship Compass · 关系罗盘
+# 🧭 So, Where Are We? · 所以我们是什么关系
 
 [简体中文](README.md) · **English**
 
@@ -8,7 +8,7 @@
 
 But its direction depends more on where you both stand: how willing each person is, whether effort is reciprocated, and what you actually do next. A well-written reply cannot make up for persistent one-sided effort.
 
-Relationship Compass draws on conversations, interaction history, and real-world circumstances to help you assess the relationship, choose an action, and then find the words. Separate records for each person give future discussions something concrete to build on.
+So, Where Are We? draws on conversations, interaction history, and real-world circumstances to help you assess the relationship, choose an action, and then find the words. Separate records for each person give future discussions something concrete to build on.
 
 **Understand the relationship → Choose an action → Draft a reply → Record and review**
 
@@ -29,7 +29,7 @@ Relationship Compass draws on conversations, interaction history, and real-world
 
 **It starts with the material you provide: what was said, what happened, and what you want from the relationship.**
 
-When you ask to review a particular person, Compass also uses that person's saved background, timeline, and interaction records. Missing information stays unknown.
+When you ask to review a particular person, the skill also uses that person's saved background, timeline, and interaction records. Missing information stays unknown.
 
 It looks at these dimensions:
 
@@ -68,7 +68,7 @@ Any scores in the compass are heuristic estimates, not statements such as “The
 
 ## From assessment to action
 
-“Where you stand” means how each person sees the relationship, how much each is willing to invest, and whether expectations align. Compass uses your goals and the other person's responses to help you choose a concrete next step:
+“Where you stand” means how each person sees the relationship, how much each is willing to invest, and whether expectations align. The skill uses your goals and the other person's responses to help you choose a concrete next step:
 
 - **Move forward:** when interest is mutual, make a specific, low-pressure invitation and follow through on the arrangements.
 - **Clarify:** when expectations differ or you keep guessing, state your needs and ask what you need to understand.
@@ -87,7 +87,7 @@ Drafted chat messages default to no more than 20 characters each, without punctu
 
 “We met a month ago. I usually start our conversations, and their replies are warm. But I've suggested meeting twice, and both times they said they were busy without offering another time. Should I ask again?”
 
-**Relationship Compass:**
+**So, Where Are We?**
 
 “Separate chatting from making plans. They are willing to reply, but so far there hasn't been a shared effort to arrange a meeting.
 
@@ -109,7 +109,7 @@ You: Save a record of today's meeting with B…
 You: Review my interactions with C over the past month. Which changes are supported by the records?
 ```
 
-**When discussing A, Compass reads only A's relevant records. Updating B does not update A or C.** If the person is unclear, it asks. It reads several people's records together only when you explicitly request a comparison of those people.
+**When discussing A, the skill reads only A's relevant records. Updating B does not update A or C.** If the person is unclear, it asks. It reads several people's records together only when you explicitly request a comparison of those people.
 
 Records are actual files that you can inspect, correct, or delete:
 
@@ -133,7 +133,7 @@ To continue in another conversation, the assistant must have access to the same 
 
 ## Getting started
 
-Relationship Compass runs inside an AI assistant that can read the skill and its reference files. Persistent profiles also require local file read/write capabilities.
+So, Where Are We? runs inside an AI assistant that can read the skill and its reference files. Persistent profiles also require local file read/write capabilities.
 
 ### Prerequisites
 
@@ -143,52 +143,52 @@ Relationship Compass runs inside an AI assistant that can read the skill and its
 
 ### Command-line installation (project scope, targeting Codex)
 
-Open a terminal in the working directory where you intend to use Compass, then run:
+Open a terminal in the working directory where you intend to use the skill, then run:
 
 ```bash
-npx --yes skills@1.7.0 add Minggnim-jpg/relationship-compass --agent codex --skill compass --yes
+npx --yes skills@1.7.0 add Minggnim-jpg/relationship-compass --agent codex --skill so-where-are-we --yes
 ```
 
-This installs into `.agents/skills/compass/` in the current directory, without a global installation flag. If that project already has a skill with the same name, compare the contents and preserve your configuration first. If you already use a skill manager, follow its distribution rules.
+This installs into `.agents/skills/so-where-are-we/` in the current directory, without a global installation flag. If that project already has a skill with the same name, compare the contents and preserve your configuration first. If you already use a skill manager, follow its distribution rules.
 
-Check whether the installer lists `compass`:
+Check whether the installer lists `so-where-are-we`:
 
 ```bash
 npx --yes skills@1.7.0 list --agent codex
 ```
 
-A listing confirms installer recognition of the files, not model loading. Open the same working directory in your AI assistant and explicitly select `compass` using the host's skill-loading mechanism; implicit invocation is disabled for this skill. If it is not found, check the working directory and skill discovery paths. For other hosts, consult the [skills CLI documentation](https://github.com/vercel-labs/skills); they were not individually tested here.
+A listing confirms installer recognition of the files, not model loading. Open the same working directory in your AI assistant and explicitly select `so-where-are-we` using the host's skill-loading mechanism; implicit invocation is disabled for this skill. If it is not found, check the working directory and skill discovery paths. For other hosts, consult the [skills CLI documentation](https://github.com/vercel-labs/skills); they were not individually tested here.
 
 ### Alternatively, ask your assistant to install it
 
 Give the following request to an assistant that supports local skills:
 
 ```text
-Download Relationship Compass from https://github.com/Minggnim-jpg/relationship-compass
-and install it as compass using this tool's skill installation rules.
+Download So, Where Are We? from https://github.com/Minggnim-jpg/relationship-compass
+and install it as so-where-are-we using this tool's skill installation rules.
 Preserve the structure of SKILL.md, agents/, and references/.
 If a skill with that name already exists, show the differences first;
 do not overwrite existing configuration or personal data.
 ```
 
-You can also download the repository and place the complete skill files in your host's `compass` skill directory. Consult that host's documentation for the location and loading procedure. This repository contains skill instructions and reference material; it is not a standalone chat application.
+You can also download the repository and place the complete skill files in your host's `so-where-are-we` skill directory. Consult that host's documentation for the location and loading procedure. This repository contains skill instructions and reference material; it is not a standalone chat application.
 
 ### First use
 
-Once `compass` is installed and loaded, start with a concrete question:
+Once `so-where-are-we` is installed and loaded, start with a concrete question:
 
 ```text
-Use compass (Relationship Compass) to help me understand this interaction.
+Use so-where-are-we (So, Where Are We?) to help me understand this interaction.
 The background is… My goal is… Here is the conversation…
 ```
 
 ```text
-Use Relationship Compass to help me reply.
+Use So, Where Are We? to help me reply.
 I want to say… Keep it natural, and don't make promises I can't keep.
 ```
 
 ```text
-Use compass to create a separate profile for A.
+Use so-where-are-we to create a separate profile for A.
 Save it in compass-data/ in the current working directory and report the file location.
 Start by recording this background…
 ```
@@ -217,13 +217,13 @@ The current assistant then explicitly read the installed skill and performed ana
 
 A file workflow was exercised with three fictional people: creating profiles, saving entries, and reading them back. Updating B left A's and C's files unchanged. This checks that specific workflow, not every model, host, or long-term usage scenario.
 
-Compass provides relationship analysis and wording suggestions. It cannot guarantee another person's thoughts or the outcome of a relationship. Respect a clear refusal; analysis cannot replace communication between the people involved.
+The skill provides relationship analysis and wording suggestions. It cannot guarantee another person's thoughts or the outcome of a relationship. Respect a clear refusal; analysis cannot replace communication between the people involved.
 
 ## Help improve it
 
 Contributions can include difficult scenarios, corrections to unsupported claims or references, and feedback on wording that works in practice. Use fictional or thoroughly anonymized material when submitting examples.
 
-If Compass helped you think through a difficult moment, leave a Star so you can find it again.
+If the skill helped you think through a difficult moment, leave a Star so you can find it again.
 
 ## License
 
