@@ -146,7 +146,7 @@ So, Where Are We? runs inside an AI assistant that can read the skill and its re
 Open a terminal in the working directory where you intend to use the skill, then run:
 
 ```bash
-npx --yes skills@1.7.0 add Minggnim-jpg/relationship-compass --agent codex --skill so-where-are-we --yes
+npx --yes skills@1.7.0 add Minggnim-jpg/so-where-are-we --agent codex --skill so-where-are-we --yes
 ```
 
 This installs into `.agents/skills/so-where-are-we/` in the current directory, without a global installation flag. If that project already has a skill with the same name, compare the contents and preserve your configuration first. If you already use a skill manager, follow its distribution rules.
@@ -164,7 +164,7 @@ A listing confirms installer recognition of the files, not model loading. Open t
 Give the following request to an assistant that supports local skills:
 
 ```text
-Download So, Where Are We? from https://github.com/Minggnim-jpg/relationship-compass
+Download So, Where Are We? from https://github.com/Minggnim-jpg/so-where-are-we
 and install it as so-where-are-we using this tool's skill installation rules.
 Preserve the structure of SKILL.md, agents/, and references/.
 If a skill with that name already exists, show the differences first;

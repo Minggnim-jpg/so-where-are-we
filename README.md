@@ -146,7 +146,7 @@ compass-data/
 在你准备用来使用「所以我们是什么关系」的工作目录打开终端，运行：
 
 ```bash
-npx --yes skills@1.7.0 add Minggnim-jpg/relationship-compass --agent codex --skill so-where-are-we --yes
+npx --yes skills@1.7.0 add Minggnim-jpg/so-where-are-we --agent codex --skill so-where-are-we --yes
 ```
 
 此命令安装到当前目录的 `.agents/skills/so-where-are-we/`，没有使用全局安装选项。若当前项目已有同名 Skill，先比较内容并保留原配置；已有技能管理工具的用户应继续遵循自己的分发规则。
@@ -164,7 +164,7 @@ npx --yes skills@1.7.0 list --agent codex
 将下面这段话交给支持本地 Skill 的 AI 助手：
 
 ```text
-请从 https://github.com/Minggnim-jpg/relationship-compass 下载「所以我们是什么关系」，
+请从 https://github.com/Minggnim-jpg/so-where-are-we 下载「所以我们是什么关系」，
 按当前工具的 Skill 安装规则安装为 so-where-are-we，保留 SKILL.md、agents/ 和 references/ 的结构。
 如果已有同名 Skill，先展示差异，不覆盖已有配置或个人数据。
 ```
